@@ -1,0 +1,17 @@
+## macOS / Xcode
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+## SwiftPM
+.swiftpm/
+.build/
+Packages/
+Package.pins
+Package.resolved

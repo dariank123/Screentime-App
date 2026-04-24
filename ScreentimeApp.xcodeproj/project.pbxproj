@@ -7,50 +7,50 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		BB00000000000000000001 /* ScreentimeAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000001 /* ScreentimeAppApp.swift */; };
-		BB00000000000000000002 /* UserSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000002 /* UserSettings.swift */; };
-		BB00000000000000000003 /* AppUsage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000003 /* AppUsage.swift */; };
-		BB00000000000000000004 /* BrainHealth.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000004 /* BrainHealth.swift */; };
-		BB00000000000000000005 /* MockDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000005 /* MockDataService.swift */; };
-		BB00000000000000000006 /* PersistenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000006 /* PersistenceService.swift */; };
-		BB00000000000000000007 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000007 /* NotificationService.swift */; };
-		BB00000000000000000008 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000008 /* AppState.swift */; };
-		BB00000000000000000009 /* FocusViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000009 /* FocusViewModel.swift */; };
-		BB00000000000000000010 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000010 /* RootView.swift */; };
-		BB00000000000000000011 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000011 /* OnboardingView.swift */; };
-		BB00000000000000000012 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000012 /* DashboardView.swift */; };
-		BB00000000000000000013 /* AppSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000013 /* AppSelectionView.swift */; };
-		BB00000000000000000014 /* FocusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000014 /* FocusView.swift */; };
-		BB00000000000000000015 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000015 /* SettingsView.swift */; };
-		BB00000000000000000016 /* InterventionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000016 /* InterventionView.swift */; };
-		BB00000000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000017 /* Assets.xcassets */; };
-		BB00000000000000000018 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000018 /* Preview Assets.xcassets */; };
+		1B0000000000000000000001 /* ScreentimeAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000001 /* ScreentimeAppApp.swift */; };
+		1B0000000000000000000002 /* UserSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000002 /* UserSettings.swift */; };
+		1B0000000000000000000003 /* AppUsage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000003 /* AppUsage.swift */; };
+		1B0000000000000000000004 /* BrainHealth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000004 /* BrainHealth.swift */; };
+		1B0000000000000000000005 /* MockDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000005 /* MockDataService.swift */; };
+		1B0000000000000000000006 /* PersistenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000006 /* PersistenceService.swift */; };
+		1B0000000000000000000007 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000007 /* NotificationService.swift */; };
+		1B0000000000000000000008 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000008 /* AppState.swift */; };
+		1B0000000000000000000009 /* FocusViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000009 /* FocusViewModel.swift */; };
+		1B0000000000000000000010 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000010 /* RootView.swift */; };
+		1B0000000000000000000011 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000011 /* OnboardingView.swift */; };
+		1B0000000000000000000012 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000012 /* DashboardView.swift */; };
+		1B0000000000000000000013 /* AppSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000013 /* AppSelectionView.swift */; };
+		1B0000000000000000000014 /* FocusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000014 /* FocusView.swift */; };
+		1B0000000000000000000015 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000015 /* SettingsView.swift */; };
+		1B0000000000000000000016 /* InterventionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000016 /* InterventionView.swift */; };
+		1B0000000000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000017 /* Assets.xcassets */; };
+		1B0000000000000000000018 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000018 /* Preview Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		AA00000000000000000001 /* ScreentimeAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreentimeAppApp.swift; sourceTree = "<group>"; };
-		AA00000000000000000002 /* UserSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSettings.swift; sourceTree = "<group>"; };
-		AA00000000000000000003 /* AppUsage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUsage.swift; sourceTree = "<group>"; };
-		AA00000000000000000004 /* BrainHealth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrainHealth.swift; sourceTree = "<group>"; };
-		AA00000000000000000005 /* MockDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockDataService.swift; sourceTree = "<group>"; };
-		AA00000000000000000006 /* PersistenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceService.swift; sourceTree = "<group>"; };
-		AA00000000000000000007 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
-		AA00000000000000000008 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
-		AA00000000000000000009 /* FocusViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusViewModel.swift; sourceTree = "<group>"; };
-		AA00000000000000000010 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
-		AA00000000000000000011 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
-		AA00000000000000000012 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
-		AA00000000000000000013 /* AppSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSelectionView.swift; sourceTree = "<group>"; };
-		AA00000000000000000014 /* FocusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusView.swift; sourceTree = "<group>"; };
-		AA00000000000000000015 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
-		AA00000000000000000016 /* InterventionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterventionView.swift; sourceTree = "<group>"; };
-		AA00000000000000000017 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		AA00000000000000000018 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		DD00000000000000000001 /* ScreentimeApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScreentimeApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A0000000000000000000001 /* ScreentimeAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreentimeAppApp.swift; sourceTree = "<group>"; };
+		1A0000000000000000000002 /* UserSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSettings.swift; sourceTree = "<group>"; };
+		1A0000000000000000000003 /* AppUsage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUsage.swift; sourceTree = "<group>"; };
+		1A0000000000000000000004 /* BrainHealth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrainHealth.swift; sourceTree = "<group>"; };
+		1A0000000000000000000005 /* MockDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockDataService.swift; sourceTree = "<group>"; };
+		1A0000000000000000000006 /* PersistenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceService.swift; sourceTree = "<group>"; };
+		1A0000000000000000000007 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		1A0000000000000000000008 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		1A0000000000000000000009 /* FocusViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusViewModel.swift; sourceTree = "<group>"; };
+		1A0000000000000000000010 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		1A0000000000000000000011 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		1A0000000000000000000012 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		1A0000000000000000000013 /* AppSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSelectionView.swift; sourceTree = "<group>"; };
+		1A0000000000000000000014 /* FocusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusView.swift; sourceTree = "<group>"; };
+		1A0000000000000000000015 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1A0000000000000000000016 /* InterventionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterventionView.swift; sourceTree = "<group>"; };
+		1A0000000000000000000017 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1A0000000000000000000018 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		1A0000000000000000000099 /* ScreentimeApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScreentimeApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		EE00000000000000000001 /* Frameworks */ = {
+		1D0000000000000000000001 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -60,83 +60,83 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		CC00000000000000000000 /* Root */ = {
+		1C0000000000000000000000 /* Root */ = {
 			isa = PBXGroup;
 			children = (
-				CC00000000000000000001 /* ScreentimeApp */,
-				CC00000000000000000099 /* Products */,
+				1C0000000000000000000001 /* ScreentimeApp */,
+				1C0000000000000000000099 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		CC00000000000000000001 /* ScreentimeApp */ = {
+		1C0000000000000000000001 /* ScreentimeApp */ = {
 			isa = PBXGroup;
 			children = (
-				AA00000000000000000001 /* ScreentimeAppApp.swift */,
-				CC00000000000000000002 /* Models */,
-				CC00000000000000000003 /* ViewModels */,
-				CC00000000000000000004 /* Views */,
-				CC00000000000000000005 /* Services */,
-				AA00000000000000000017 /* Assets.xcassets */,
-				CC00000000000000000006 /* Preview Content */,
+				1A0000000000000000000001 /* ScreentimeAppApp.swift */,
+				1C0000000000000000000002 /* Models */,
+				1C0000000000000000000003 /* ViewModels */,
+				1C0000000000000000000004 /* Views */,
+				1C0000000000000000000005 /* Services */,
+				1A0000000000000000000017 /* Assets.xcassets */,
+				1C0000000000000000000006 /* Preview Content */,
 			);
 			path = ScreentimeApp;
 			sourceTree = "<group>";
 		};
-		CC00000000000000000002 /* Models */ = {
+		1C0000000000000000000002 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				AA00000000000000000002 /* UserSettings.swift */,
-				AA00000000000000000003 /* AppUsage.swift */,
-				AA00000000000000000004 /* BrainHealth.swift */,
+				1A0000000000000000000002 /* UserSettings.swift */,
+				1A0000000000000000000003 /* AppUsage.swift */,
+				1A0000000000000000000004 /* BrainHealth.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
 		};
-		CC00000000000000000003 /* ViewModels */ = {
+		1C0000000000000000000003 /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
-				AA00000000000000000008 /* AppState.swift */,
-				AA00000000000000000009 /* FocusViewModel.swift */,
+				1A0000000000000000000008 /* AppState.swift */,
+				1A0000000000000000000009 /* FocusViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
 		};
-		CC00000000000000000004 /* Views */ = {
+		1C0000000000000000000004 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				AA00000000000000000010 /* RootView.swift */,
-				AA00000000000000000011 /* OnboardingView.swift */,
-				AA00000000000000000012 /* DashboardView.swift */,
-				AA00000000000000000013 /* AppSelectionView.swift */,
-				AA00000000000000000014 /* FocusView.swift */,
-				AA00000000000000000015 /* SettingsView.swift */,
-				AA00000000000000000016 /* InterventionView.swift */,
+				1A0000000000000000000010 /* RootView.swift */,
+				1A0000000000000000000011 /* OnboardingView.swift */,
+				1A0000000000000000000012 /* DashboardView.swift */,
+				1A0000000000000000000013 /* AppSelectionView.swift */,
+				1A0000000000000000000014 /* FocusView.swift */,
+				1A0000000000000000000015 /* SettingsView.swift */,
+				1A0000000000000000000016 /* InterventionView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
 		};
-		CC00000000000000000005 /* Services */ = {
+		1C0000000000000000000005 /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				AA00000000000000000005 /* MockDataService.swift */,
-				AA00000000000000000006 /* PersistenceService.swift */,
-				AA00000000000000000007 /* NotificationService.swift */,
+				1A0000000000000000000005 /* MockDataService.swift */,
+				1A0000000000000000000006 /* PersistenceService.swift */,
+				1A0000000000000000000007 /* NotificationService.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
 		};
-		CC00000000000000000006 /* Preview Content */ = {
+		1C0000000000000000000006 /* Preview Content */ = {
 			isa = PBXGroup;
 			children = (
-				AA00000000000000000018 /* Preview Assets.xcassets */,
+				1A0000000000000000000018 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
 			sourceTree = "<group>";
 		};
-		CC00000000000000000099 /* Products */ = {
+		1C0000000000000000000099 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				DD00000000000000000001 /* ScreentimeApp.app */,
+				1A0000000000000000000099 /* ScreentimeApp.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -144,13 +144,13 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		FF00000000000000000001 /* ScreentimeApp */ = {
+		1E0000000000000000000001 /* ScreentimeApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = FF00000000000000000099 /* Build configuration list for PBXNativeTarget "ScreentimeApp" */;
+			buildConfigurationList = 2B0000000000000000000002 /* Build configuration list for PBXNativeTarget "ScreentimeApp" */;
 			buildPhases = (
-				FF00000000000000000002 /* Sources */,
-				EE00000000000000000001 /* Frameworks */,
-				FF00000000000000000003 /* Resources */,
+				1D0000000000000000000002 /* Sources */,
+				1D0000000000000000000001 /* Frameworks */,
+				1D0000000000000000000003 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -158,25 +158,25 @@
 			);
 			name = ScreentimeApp;
 			productName = ScreentimeApp;
-			productReference = DD00000000000000000001 /* ScreentimeApp.app */;
+			productReference = 1A0000000000000000000099 /* ScreentimeApp.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		11000000000000000000 /* Project object */ = {
+		1F0000000000000000000001 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1500;
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
-					FF00000000000000000001 = {
+					1E0000000000000000000001 = {
 						CreatedOnToolsVersion = 15.0;
 					};
 				};
 			};
-			buildConfigurationList = 11000000000000000000099 /* Build configuration list for PBXProject "ScreentimeApp" */;
+			buildConfigurationList = 2B0000000000000000000001 /* Build configuration list for PBXProject "ScreentimeApp" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -184,60 +184,59 @@
 				en,
 				Base,
 			);
-			mainGroup = CC00000000000000000000;
-			productRefGroup = CC00000000000000000099 /* Products */;
+			mainGroup = 1C0000000000000000000000;
+			productRefGroup = 1C0000000000000000000099 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				FF00000000000000000001 /* ScreentimeApp */,
+				1E0000000000000000000001 /* ScreentimeApp */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		FF00000000000000000003 /* Resources */ = {
+		1D0000000000000000000003 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BB00000000000000000018 /* Preview Assets.xcassets in Resources */,
-				BB00000000000000000017 /* Assets.xcassets in Resources */,
+				1B0000000000000000000018 /* Preview Assets.xcassets in Resources */,
+				1B0000000000000000000017 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		FF00000000000000000002 /* Sources */ = {
+		1D0000000000000000000002 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BB00000000000000000001 /* ScreentimeAppApp.swift in Sources */,
-				BB00000000000000000002 /* UserSettings.swift in Sources */,
-				BB00000000000000000003 /* AppUsage.swift in Sources */,
-				BB00000000000000000004 /* BrainHealth.swift in Sources */,
-				BB00000000000000000005 /* MockDataService.swift in Sources */,
-				BB00000000000000000006 /* PersistenceService.swift in Sources */,
-				BB00000000000000000007 /* NotificationService.swift in Sources */,
-				BB00000000000000000008 /* AppState.swift in Sources */,
-				BB00000000000000000009 /* FocusViewModel.swift in Sources */,
-				BB00000000000000000010 /* RootView.swift in Sources */,
-				BB00000000000000000011 /* OnboardingView.swift in Sources */,
-				BB00000000000000000012 /* DashboardView.swift in Sources */,
-				BB00000000000000000013 /* AppSelectionView.swift in Sources */,
-				BB00000000000000000014 /* FocusView.swift in Sources */,
-				BB00000000000000000015 /* SettingsView.swift in Sources */,
-				BB00000000000000000016 /* InterventionView.swift in Sources */,
+				1B0000000000000000000001 /* ScreentimeAppApp.swift in Sources */,
+				1B0000000000000000000002 /* UserSettings.swift in Sources */,
+				1B0000000000000000000003 /* AppUsage.swift in Sources */,
+				1B0000000000000000000004 /* BrainHealth.swift in Sources */,
+				1B0000000000000000000005 /* MockDataService.swift in Sources */,
+				1B0000000000000000000006 /* PersistenceService.swift in Sources */,
+				1B0000000000000000000007 /* NotificationService.swift in Sources */,
+				1B0000000000000000000008 /* AppState.swift in Sources */,
+				1B0000000000000000000009 /* FocusViewModel.swift in Sources */,
+				1B0000000000000000000010 /* RootView.swift in Sources */,
+				1B0000000000000000000011 /* OnboardingView.swift in Sources */,
+				1B0000000000000000000012 /* DashboardView.swift in Sources */,
+				1B0000000000000000000013 /* AppSelectionView.swift in Sources */,
+				1B0000000000000000000014 /* FocusView.swift in Sources */,
+				1B0000000000000000000015 /* SettingsView.swift in Sources */,
+				1B0000000000000000000016 /* InterventionView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		22000000000000000000001 /* Debug */ = {
+		2A0000000000000000000001 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -270,7 +269,6 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -286,7 +284,6 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -296,11 +293,10 @@
 			};
 			name = Debug;
 		};
-		22000000000000000000002 /* Release */ = {
+		2A0000000000000000000002 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -333,7 +329,6 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -343,7 +338,6 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -352,7 +346,7 @@
 			};
 			name = Release;
 		};
-		22000000000000000000003 /* Debug */ = {
+		2A0000000000000000000003 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -380,7 +374,7 @@
 			};
 			name = Debug;
 		};
-		22000000000000000000004 /* Release */ = {
+		2A0000000000000000000004 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -411,25 +405,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		11000000000000000000099 /* Build configuration list for PBXProject "ScreentimeApp" */ = {
+		2B0000000000000000000001 /* Build configuration list for PBXProject "ScreentimeApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				22000000000000000000001 /* Debug */,
-				22000000000000000000002 /* Release */,
+				2A0000000000000000000001 /* Debug */,
+				2A0000000000000000000002 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		FF00000000000000000099 /* Build configuration list for PBXNativeTarget "ScreentimeApp" */ = {
+		2B0000000000000000000002 /* Build configuration list for PBXNativeTarget "ScreentimeApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				22000000000000000000003 /* Debug */,
-				22000000000000000000004 /* Release */,
+				2A0000000000000000000003 /* Debug */,
+				2A0000000000000000000004 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 11000000000000000000 /* Project object */;
+	rootObject = 1F0000000000000000000001 /* Project object */;
 }
